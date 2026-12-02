@@ -49,10 +49,12 @@ h1{font-size:34px!important}
 h2{font-size:26px!important}
 .lead{font-size:15px!important}
 .phones>figure{zoom:.85}
-.cards{display:grid!important;grid-template-columns:1fr 1fr;gap:10px!important}
+.cards{display:grid!important;grid-template-columns:1fr 1fr;gap:10px!important;align-items:start!important}
 .cards>.card:nth-child(3){grid-column:1/-1}
 .cards>.card:nth-child(3) ul{display:grid!important;grid-template-columns:1fr 1fr;column-gap:12px}
 .card{padding:16px!important;gap:10px!important;border-radius:18px!important}
+.pk>summary{gap:10px!important}
+.pk-more{padding-top:10px!important;font-size:13px!important}
 .card h3{font-size:17px!important}
 .card .price{font-size:30px!important}
 .card p{font-size:12.5px!important;line-height:1.45!important}
@@ -83,14 +85,14 @@ details[open] .plus{transform:rotate(45deg)}
     <a href="#proces" style="color: #5B6663; text-decoration: none">Kako radimo</a>
     <a href="#faq" style="color: #5B6663; text-decoration: none">Pitanja</a>
   </nav>
-  <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ctinvestmentswork%40gmail.com&amp;su=Upit%20%E2%80%93%20Presek%20Stanja&amp;body=Naziv%20firme%3A%20" target="_blank" rel="noopener" style="background: #16201F; color: #F3EEE5; padding: 12px 22px; border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 15px">Zakaži analizu</a>
+  <a class="btn" href="https://wa.me/447403113911?text=Zdravo!%20Zanima%20me%20analiza%20za%20moju%20firmu." target="_blank" rel="noopener" style="background: #16201F; color: #F3EEE5; padding: 12px 22px; border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 15px">Zakaži analizu</a>
 </header>
 
 <!-- HERO -->
 <section class="hero" style="max-width: 1000px; margin: 0 auto; padding: 88px clamp(20px, 4vw, 32px) 104px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px">
   <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #1F5C57">Finansijska analiza za vlasnike firmi</span>
   <h1 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: clamp(48px, 7vw, 92px); line-height: 1.02; letter-spacing: -0.04em">Gde Vaša firma<br><span style="background: linear-gradient(180deg, transparent 60%, #F2C94C 60%, #F2C94C 90%, transparent 90%); padding: 0 6px">zaista stoji?</span></h1>
-  <p class="lead" style="margin: 0; font-size: 20px; line-height: 1.55; color: #5B6663; max-width: 600px">Pretvaramo bilanse i tabele u jasan presek stanja, kroz kratak video ili detaljan izveštaj sa konkretnim preporukama. Bez žargona, za vlasnike.</p>
+  <p class="lead" style="margin: 0; font-size: 20px; line-height: 1.55; color: #5B6663; max-width: 600px">Pretvaramo bilanse i tabele u jasan presek stanja, kroz kratak video ili detaljan izveštaj sa konkretnim preporukama.</p>
   <div class="herobtns" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px">
     <a class="btn" href="#paketi" style="background: #16201F; color: #F3EEE5; padding: 16px 28px; border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 16px">Pogledaj pakete</a>
     <a class="btn" href="#primeri" style="color: #16201F; padding: 16px 28px; border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 16px; border: 1.5px solid #16201F">Pogledaj primere</a>
@@ -222,51 +224,63 @@ details[open] .plus{transform:rotate(45deg)}
       <h2 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: clamp(36px, 4.6vw, 56px); line-height: 1.04; letter-spacing: -0.035em">Izaberite koliko duboko idemo.</h2>
     </div>
 
-    <div class="cards" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
+    <div class="cards" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
       <div class="card" style="flex: 1 1 320px; min-width: 0; background: #FBF8F2; border: 1px solid #E2DACB; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 22px">
-        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1F5C57">Video</span>
+        <details class="pk">
+        <summary style="display: flex; flex-direction: column; gap: 22px"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1F5C57">Video</span>
         <h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em">Brzi presek</h3>
         <span class="price" style="font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 64px; letter-spacing: -0.04em; line-height: 1">35 €</span>
         <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #5B6663">Video analiza vaše firme na osnovu javno dostupnih finansijskih izveštaja.</p>
-        <ul style="margin: 0; padding: 22px 0 0; list-style: none; border-top: 1px solid #E2DACB; display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+        <span class="pk-more" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 14px; font-weight: 600; border-top: 1px solid #E2DACB; padding-top: 16px">Šta dobijate<svg class="plus" style="flex: none" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></span>
+        </summary>
+        <ul style="margin: 0; padding: 14px 0 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 15px">
           <li style="display: flex; gap: 10px"><span style="color: #1F5C57; font-weight: 700">✓</span>Video analiza poslovanja</li>
           <li style="display: flex; gap: 10px"><span style="color: #1F5C57; font-weight: 700">✓</span>Ključni pokazatelji, jednostavno objašnjeni</li>
           <li style="display: flex; gap: 10px"><span style="color: #1F5C57; font-weight: 700">✓</span>Bez slanja internih podataka</li>
           <li style="display: flex; gap: 10px"><span style="color: #1F5C57; font-weight: 700">✓</span>Gotovo za 1–2 radna dana</li>
         </ul>
-        <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ctinvestmentswork%40gmail.com&amp;su=Brzi%20presek%20%2835%20%E2%82%AC%29&amp;body=Naziv%20firme%3A%20" target="_blank" rel="noopener" style="margin-top: auto; text-align: center; padding: 15px; border-radius: 999px; border: 1.5px solid #16201F; color: #16201F; text-decoration: none; font-weight: 600; font-size: 15px">Izaberi</a>
+        </details>
+        <a class="btn" href="https://wa.me/447403113911?text=Zdravo!%20Zanima%20me%20paket%20Brzi%20presek%20(35%20%E2%82%AC).%20Naziv%20firme%3A%20" target="_blank" rel="noopener" style="margin-top: auto; text-align: center; padding: 15px; border-radius: 999px; border: 1.5px solid #16201F; color: #16201F; text-decoration: none; font-weight: 600; font-size: 15px">Izaberi</a>
       </div>
 
       <div class="card" style="flex: 1 1 320px; min-width: 0; background: #FBF8F2; border: 1px solid #E2DACB; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 22px">
-        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1F5C57">Video + vaši podaci</span>
+        <details class="pk">
+        <summary style="display: flex; flex-direction: column; gap: 22px"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1F5C57">Video + vaši podaci</span>
         <h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em">Dubinski presek</h3>
         <span class="price" style="font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 64px; letter-spacing: -0.04em; line-height: 1">100 €</span>
         <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #5B6663">Video analiza na osnovu vaših podataka, kroz više godina poslovanja.</p>
-        <ul style="margin: 0; padding: 22px 0 0; list-style: none; border-top: 1px solid #E2DACB; display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+        <span class="pk-more" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 14px; font-weight: 600; border-top: 1px solid #E2DACB; padding-top: 16px">Šta dobijate<svg class="plus" style="flex: none" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></span>
+        </summary>
+        <ul style="margin: 0; padding: 14px 0 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 15px">
           <li style="display: flex; gap: 10px"><span style="color: #1F5C57; font-weight: 700">✓</span>Analiza vaših internih podataka</li>
           <li style="display: flex; gap: 10px"><span style="color: #1F5C57; font-weight: 700">✓</span>Višegodišnje poređenje i trendovi</li>
           <li style="display: flex; gap: 10px"><span style="color: #1F5C57; font-weight: 700">✓</span>Prihodi, troškovi i marže kroz godine</li>
           <li style="display: flex; gap: 10px"><span style="color: #1F5C57; font-weight: 700">✓</span>Gotovo za 2–4 radna dana</li>
         </ul>
-        <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ctinvestmentswork%40gmail.com&amp;su=Dubinski%20presek%20%28100%20%E2%82%AC%29&amp;body=Naziv%20firme%3A%20" target="_blank" rel="noopener" style="margin-top: auto; text-align: center; padding: 15px; border-radius: 999px; border: 1.5px solid #16201F; color: #16201F; text-decoration: none; font-weight: 600; font-size: 15px">Izaberi</a>
+        </details>
+        <a class="btn" href="https://wa.me/447403113911?text=Zdravo!%20Zanima%20me%20paket%20Dubinski%20presek%20(100%20%E2%82%AC).%20Naziv%20firme%3A%20" target="_blank" rel="noopener" style="margin-top: auto; text-align: center; padding: 15px; border-radius: 999px; border: 1.5px solid #16201F; color: #16201F; text-decoration: none; font-weight: 600; font-size: 15px">Izaberi</a>
       </div>
 
       <div class="card" style="flex: 1 1 320px; min-width: 0; background: #16201F; color: #F3EEE5; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 22px">
-        <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+        <details class="pk">
+        <summary style="display: flex; flex-direction: column; gap: 22px"><div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
           <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #A9D3CB">Pisani izveštaj</span>
           <span style="background: #F2C94C; color: #16201F; font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 999px">Najkompletnije</span>
         </div>
         <h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em">Puni presek</h3>
         <span class="price" style="font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 64px; letter-spacing: -0.04em; line-height: 1">300 €</span>
         <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #BFC6C3">Kompletan izveštaj sa detaljnom analizom i konkretnim preporukama: šta da promenite i čime da počnete.</p>
-        <ul style="margin: 0; padding: 22px 0 0; list-style: none; border-top: 1px solid #2E3938; display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+        <span class="pk-more" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 14px; font-weight: 600; border-top: 1px solid #2E3938; padding-top: 16px">Šta dobijate<svg class="plus" style="flex: none" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></span>
+        </summary>
+        <ul style="margin: 0; padding: 14px 0 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 15px">
           <li style="display: flex; gap: 10px"><span style="color: #F2C94C; font-weight: 700">✓</span>Detaljan pisani izveštaj</li>
           <li style="display: flex; gap: 10px"><span style="color: #F2C94C; font-weight: 700">✓</span>Višegodišnja analiza vaših podataka</li>
           <li style="display: flex; gap: 10px"><span style="color: #F2C94C; font-weight: 700">✓</span>Konkretne, primenljive preporuke</li>
           <li style="display: flex; gap: 10px"><span style="color: #F2C94C; font-weight: 700">✓</span>Prioriteti: šta prvo, a šta kasnije</li>
           <li style="display: flex; gap: 10px"><span style="color: #F2C94C; font-weight: 700">✓</span>Gotovo za 10–15 radnih dana</li>
         </ul>
-        <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ctinvestmentswork%40gmail.com&amp;su=Puni%20presek%20%28300%20%E2%82%AC%29&amp;body=Naziv%20firme%3A%20" target="_blank" rel="noopener" style="margin-top: auto; text-align: center; padding: 15px; border-radius: 999px; background: #F3EEE5; color: #16201F; text-decoration: none; font-weight: 600; font-size: 15px">Izaberi</a>
+        </details>
+        <a class="btn" href="https://wa.me/447403113911?text=Zdravo!%20Zanima%20me%20paket%20Puni%20presek%20(300%20%E2%82%AC).%20Naziv%20firme%3A%20" target="_blank" rel="noopener" style="margin-top: auto; text-align: center; padding: 15px; border-radius: 999px; background: #F3EEE5; color: #16201F; text-decoration: none; font-weight: 600; font-size: 15px">Izaberi</a>
       </div>
     </div>
     <p style="margin: 0; text-align: center; font-size: 14px; color: #5B6663">Sve cene su u evrima.</p>
@@ -305,8 +319,8 @@ details[open] .plus{transform:rotate(45deg)}
       <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #BFC6C3; max-width: 480px">Pišite nam i zajedno ćemo odabrati paket koji ima smisla za vašu firmu.</p>
     </div>
     <div style="flex: 0 1 320px; display: flex; flex-direction: column; gap: 14px">
-      <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ctinvestmentswork%40gmail.com&amp;su=Upit%20%E2%80%93%20Presek%20Stanja&amp;body=Naziv%20firme%3A%20" target="_blank" rel="noopener" style="text-align: center; background: #F2C94C; color: #16201F; padding: 18px 28px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 17px">Zakaži analizu</a>
-      <span style="text-align: center; font-size: 14px; color: #BFC6C3"><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ctinvestmentswork%40gmail.com" target="_blank" rel="noopener" style="color: #BFC6C3">ctinvestmentswork@gmail.com</a></span>
+      <a class="btn" href="https://wa.me/447403113911?text=Zdravo!%20Zanima%20me%20analiza%20za%20moju%20firmu." target="_blank" rel="noopener" style="text-align: center; background: #F2C94C; color: #16201F; padding: 18px 28px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 17px">Zakaži analizu</a>
+      <span style="text-align: center; font-size: 14px; color: #BFC6C3"><a href="https://wa.me/447403113911" target="_blank" rel="noopener" style="color: #BFC6C3">WhatsApp: +44 7403 113911</a> · <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ctinvestmentswork%40gmail.com" target="_blank" rel="noopener" style="color: #BFC6C3">ctinvestmentswork@gmail.com</a></span>
     </div>
   </div>
 </section>

@@ -8,7 +8,7 @@
   function makeTable() { // offscreen, crta se jednom
     table = document.createElement('canvas'); table.width = cv.width; table.height = cv.height;
     const g = table.getContext('2d'); g.scale(D, D); g.fillStyle = '#E9E2D5'; g.fillRect(0, 0, W, H);
-    const fs = W < 600 ? 11 : 13, rh = fs * 1.95, cw = fs * 7.6; g.font = `500 ${fs}px Inter,system-ui,sans-serif`; g.textAlign = 'right';
+    const fs = W < 600 ? 11 : 13, rh = fs * 1.95, cw = fs * 7.6; g.font = `500 ${fs}px "Hanken Grotesk",system-ui,sans-serif`; g.textAlign = 'right';
     for (let y = rh * .8, r = 0; y < H + rh; y += rh, r++) {
       g.strokeStyle = 'rgba(22,32,31,.12)'; g.lineWidth = 1; g.beginPath(); g.moveTo(0, y + rh * .32); g.lineTo(W, y + rh * .32); g.stroke();
       for (let x = cw * .9; x < W + cw; x += cw) { const n = Math.floor(rnd() * 98e5 + 1e4), neg = rnd() < .13; g.fillStyle = neg ? 'rgba(178,58,46,.75)' : `rgba(22,32,31,${.34 + rnd() * .34})`; g.fillText((neg ? '−' : '') + n.toLocaleString('de-DE'), x, y); }
@@ -29,7 +29,7 @@
       if (i) { c.strokeStyle = 'rgba(255,255,255,.28)'; c.lineWidth = 1; for (let k = 1; k < 4; k++) { c.globalAlpha = .55 - k * .13; c.beginPath(); for (let x = X; x <= W + 8; x += 8) c.lineTo(x, top(x) + k * H * h * .2); c.stroke(); } c.globalAlpha = 1; }
       mid.push((y + h / 2) * H); y += h;
     });
-    const fs = Math.max(17, Math.min(W * .026, H * .085, 40)); c.font = `700 ${fs}px "Inter Tight",Inter,sans-serif`; c.textBaseline = 'middle';
+    const fs = Math.max(20, Math.min(W * .029, H * .095, 46)); c.font = `500 ${fs}px Newsreader,Georgia,serif`; c.textBaseline = 'middle';
     L.forEach(([n, , ink], i) => { c.fillStyle = ink; c.fillText(n, X + fs * 1.1, mid[i] + wave(X + 60, i + .5, t) * .7); });
     c.restore(); c.textBaseline = 'alphabetic';
     const gr = c.createLinearGradient(X - 46, 0, X, 0); gr.addColorStop(0, 'rgba(22,32,31,0)'); gr.addColorStop(1, 'rgba(22,32,31,.22)'); c.fillStyle = gr; c.fillRect(X - 46, 0, 46, H);
@@ -43,5 +43,5 @@
   box.addEventListener('pointermove', at); box.addEventListener('pointerdown', at); box.addEventListener('pointerleave', () => aim = null); box.addEventListener('pointercancel', () => aim = null);
   addEventListener('resize', size);
   new IntersectionObserver(([e]) => { const was = on; on = e.isIntersecting; if (on && !was && !still) requestAnimationFrame(draw); }).observe(box);
-  (document.fonts ? document.fonts.load('700 20px "Inter Tight"').then(() => document.fonts.load('500 13px Inter')) : Promise.resolve()).finally(() => { size(); requestAnimationFrame(draw); });
+  (document.fonts ? document.fonts.load('500 20px Newsreader').then(() => document.fonts.load('500 13px "Hanken Grotesk"')) : Promise.resolve()).finally(() => { size(); requestAnimationFrame(draw); });
 })();

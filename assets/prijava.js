@@ -1,5 +1,5 @@
-// Adresa Google skripte koja upisuje email u tabelu i šalje izveštaj.
-const PRIJAVA_URL = '';
+// Adresa funkcije koja upisuje email u bazu i šalje izveštaj.
+const PRIJAVA_URL = 'https://dyagortjdbwjjwyaygip.supabase.co/functions/v1/presek-prijava';
 (() => {
   const f = document.getElementById('prijava'), msg = f.querySelector('.msg'), btn = f.querySelector('button'), inp = f.email;
   const say = (t, bad) => { msg.textContent = t; msg.classList.toggle('bad', !!bad); };
